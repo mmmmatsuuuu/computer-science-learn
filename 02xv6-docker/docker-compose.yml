@@ -1,0 +1,9 @@
+services:
+  xv6:
+    image: wtakuo/xv6-env:latest
+    container_name: xv6-container
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./xv6-riscv:/home/xv6/xv6-riscv
+    working_dir: /home/xv6/xv6-riscv
